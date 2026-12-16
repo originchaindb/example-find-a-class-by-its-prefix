@@ -1,0 +1,30 @@
+[
+  [
+    {
+      "id": "EN1",
+      "language": "English"
+    },
+    {
+      "id": "EN2",
+      "language": "English"
+    },
+    {
+      "id": "ES1",
+      "language": "Spanish"
+    },
+    {
+      "id": "FR1",
+      "language": "French"
+    }
+  ],
+  [
+    {
+      "id": "EN1",
+      "week": 1
+    },
+    {
+      "id": "EN2",
+      "week": 2
+    }
+  ]
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "EN1",
+    "language": "English",
+    "week": 1
+  },
+  {
+    "id": "EN2",
+    "language": "English",
+    "week": 2
+  },
+  {
+    "id": "ES1",
+    "language": "Spanish",
+    "week": 1
+  },
+  {
+    "id": "FR1",
+    "language": "French",
+    "week": 1
+  }
+]
