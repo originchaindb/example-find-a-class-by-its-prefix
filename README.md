@@ -1,6 +1,6 @@
 # Find a class by its prefix
 
-**Language school** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#2908) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#find-a-class-by-its-prefix)
+**Language school** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#2908)
 
 **What if you only remember the first letters?** A student remembers the class code starts with E N. A prefix search can find their options without an exact code.
 
